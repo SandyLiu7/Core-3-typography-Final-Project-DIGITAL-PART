@@ -1365,7 +1365,7 @@ else APP.addEventListener('keydown', handleKeydown);
 function render() {
   clearTimeout(bookTimer);
   document.documentElement.lang = isEnglish() ? 'en' : 'zh-CN';
-  document.title = isEnglish() ? EN.ui.notebookTitle : '贼灵的“恶作剧”';
+  document.title = 'Fallacy';
   updateLanguageButton();
   if (S.stage !== 'opening-book') S.notebookNavReady = false;
   if (S.stage === 'ending' && S.endingIndex == null) S.endingIndex = 0;
